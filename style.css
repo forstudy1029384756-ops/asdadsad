@@ -9,7 +9,7 @@ body {
   background: #f5f5f5;
 }
 
-/* Header */
+
 .header {
   position: absolute;
   width: 100%;
@@ -25,7 +25,7 @@ body {
   text-decoration: none;
 }
 
-/* Hero */
+
 .hero {
   position: relative;
   height: 500px;
@@ -48,7 +48,7 @@ body {
   padding: 60px;
 }
 
-/* Catalog */
+
 .catalog {
   padding: 40px 60px;
   background: white;
@@ -78,7 +78,7 @@ body {
   color: #000000;
 }
 
-/* Footer */
+
 .footer {
   text-align: center;
   padding: 20px;
